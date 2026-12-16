@@ -45,7 +45,31 @@
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta name="twitter:card" content="summary_large_image">
-    </head>
+        <style>
+        /* Readings page redesign (Dec 2026) — page-scoped rd- classes */
+        .rd-sub{max-width:640px}
+        .rd-trust{color:var(--dusty-mauve);font-size:.95rem}
+        .rd-guide{border:1px solid var(--muted-taupe);margin:1.5rem 0 1rem;background:#fff}
+        .rd-guide div{display:flex;justify-content:space-between;gap:1rem;padding:.8rem 1.1rem;border-bottom:1px solid #e7ddc4}
+        .rd-guide div:last-child{border-bottom:none}
+        .rd-guide b{color:var(--dusty-mauve);font-weight:600;text-align:right}
+        .rd-cards{display:grid;grid-template-columns:1fr;gap:2rem;margin-top:2rem}
+        .rd-fmt{letter-spacing:.18em;text-transform:uppercase;font-size:.8rem;color:var(--dusty-mauve);margin:.2rem 0 .6rem}
+        .rd-best{font-style:italic}
+        .rd-card .price-list a{display:flex;justify-content:space-between;gap:1rem;padding:.35rem 0}
+        .rd-card .price-list a span{color:var(--dusty-mauve);white-space:nowrap}
+        .rd-ideal{margin-top:1rem}
+        .rd-btn{display:inline-block;margin-top:1.2rem;padding:.7rem 1.6rem;background-color:var(--warm-gold);color:var(--deep-plum);text-decoration:none;font-size:.92rem;letter-spacing:.04em;border:1px solid var(--warm-gold)}
+        .rd-btn:hover{background-color:var(--deep-plum);border-color:var(--deep-plum);color:var(--soft-cream)}
+        .rd-note{text-align:center;font-style:italic;margin-top:1.5rem}
+        .rd-value{text-align:center;border:1px dashed var(--warm-gold);padding:2rem 1.6rem;margin:2rem 0;background:#fff}
+        .rd-badge{display:inline-block;background:var(--warm-gold);color:var(--deep-plum);border-radius:999px;padding:.35rem 1.1rem;font-size:.85rem;letter-spacing:.04em;margin-top:.6rem}
+        .rd-quote{font-style:italic;text-align:center;max-width:640px;margin:1.6rem auto .3rem;font-size:1.05rem}
+        .rd-who{text-align:center;color:var(--dusty-mauve);font-size:.9rem;margin-bottom:1rem}
+        .rd-steps{max-width:640px;margin:1rem 0 1rem 1.4rem;line-height:1.7;color:var(--deep-plum)}
+        @media(max-width:640px){.rd-guide div{flex-direction:column;gap:.2rem}.rd-guide b{text-align:left}}
+    </style>
+</head>
 <body>
     <a class="skip-link" href="#main">Skip to content</a>
     
@@ -70,102 +94,136 @@
 
     <main id="main">
         <section>
-            <h1>Live, recorded and face-to-face tarot readings from $60</h1>
-            <p>Three ways to receive personalised tarot guidance.</p>
+            <h1>Clarity on the questions that keep circling</h1>
+            <p class="rd-sub">Whether you want a real-time conversation, a reading you can replay, or an in-person session in Box Hill, every reading is designed to give you a clearer view — so you can decide for yourself. Perspective, not prediction.</p>
+            <p class="rd-trust">Written summary (PDF) included with every reading · Honest guidance, without fear-based language · From AUD $60</p>
 
-            <div class="reading-grid">
-                <article class="reading-card">
-                    <h3>Live Video Reading</h3>
-                    <p>A private conversation with Loveleen.</p>
-                    <p>Meet on Zoom or Google Meet and work through your questions together.</p>
-                    <p>Choose your session length:</p>
+            <h2>Find the experience that feels right</h2>
+            <div class="rd-guide">
+                <div><span>&ldquo;I want to talk it through and ask questions as we go.&rdquo;</span><b>Live Video Reading</b></div>
+                <div><span>&ldquo;I want privacy, and to rewatch in my own time.&rdquo;</span><b>Recorded Video Reading</b></div>
+                <div><span>&ldquo;I value being in the same room.&rdquo;</span><b>Face-to-Face Reading in Box Hill</b></div>
+                <div><span>&ldquo;It's my first reading / I have one focused question.&rdquo;</span><b>30-minute Live, or 5-question Recorded</b></div>
+                <div><span>&ldquo;There's a lot on my mind.&rdquo;</span><b>90-minute Live, or 11-question Recorded</b></div>
+            </div>
+            <p>Still deciding between live and recorded? <a href="blog/live-or-recorded-tarot-reading.html">Read the comparison on the blog</a>.</p>
 
+            <div class="rd-cards">
+                <article class="reading-card rd-card">
+                    <h3>The Clarity Sessions</h3>
+                    <p class="rd-fmt">Live Video Reading</p>
+                    <p class="rd-best">Best when you want to talk it through in real time.</p>
+                    <p>A private one-to-one conversation with Loveleen on Zoom or Google Meet. Explore what's on your mind, see the cards together, and ask follow-up questions as the reading unfolds.</p>
                     <div class="price-list">
-                        <a href="contact.html?type=live&package=live-30">30 minutes — AUD $60</a>
-                        <a href="contact.html?type=live&package=live-60">60 minutes — AUD $80</a>
-                        <a href="contact.html?type=live&package=live-90">90 minutes — AUD $100</a>
+                        <a href="contact.html?type=live&package=live-30"><strong>The Essential — 30 minutes</strong><span>AUD $60</span></a>
+                        <a href="contact.html?type=live&package=live-60"><strong>The Insight — 60 minutes</strong><span>AUD $80</span></a>
+                        <a href="contact.html?type=live&package=live-90"><strong>The Deep Dive — 90 minutes</strong><span>AUD $100</span></a>
                     </div>
-
                     <div class="includes">
-                        <p>Every live reading includes:</p>
+                        <p>Every session includes:</p>
                         <ul>
                             <li>Personalised tarot interpretation</li>
                             <li>Private Zoom or Google Meet session</li>
+                            <li>Time for follow-up questions</li>
                             <li>Written summary (PDF) included</li>
-                            <li>Time to ask follow-up questions in the session</li>
                         </ul>
                     </div>
+                    <p class="rd-ideal"><strong>Ideal if:</strong> you have a few focused questions, or a situation that benefits from dialogue and clarification as you go.</p>
+                    <a class="rd-btn" href="contact.html?type=live">Book a live conversation</a>
                 </article>
 
-                <article class="reading-card">
-                    <h3>Recorded Video Reading</h3>
-                    <p>Your reading, when you are ready.</p>
-                    <p>Submit your questions and Loveleen records a personalised reading for you.</p>
-                    <p>Choose how many questions:</p>
-
+                <article class="reading-card rd-card">
+                    <h3>The Clarity, On Your Time</h3>
+                    <p class="rd-fmt">Recorded Video Reading</p>
+                    <p class="rd-best">Best when you want depth you can return to.</p>
+                    <p>Your questions, your space, your own time to reflect. Submit your questions and Loveleen records a personalised video reading you can watch and revisit whenever you need it.</p>
                     <div class="price-list">
-                        <a href="contact.html?type=recorded&package=rec-5">5 questions — AUD $60</a>
-                        <a href="contact.html?type=recorded&package=rec-7">7 questions — AUD $80</a>
-                        <a href="contact.html?type=recorded&package=rec-11">11 questions — AUD $100</a>
+                        <a href="contact.html?type=recorded&package=rec-5"><strong>The Essential — 5 questions</strong><span>AUD $60</span></a>
+                        <a href="contact.html?type=recorded&package=rec-7"><strong>The Insight — 7 questions</strong><span>AUD $80</span></a>
+                        <a href="contact.html?type=recorded&package=rec-11"><strong>The Complete — 11 questions</strong><span>AUD $100</span></a>
                     </div>
-
                     <div class="includes">
-                        <p>Every recorded reading includes:</p>
+                        <p>Every reading includes:</p>
                         <ul>
-                            <li>Personalised recorded tarot reading</li>
+                            <li>Personalised recorded video</li>
                             <li>Each question addressed in turn</li>
-                            <li>Written summary (PDF) included</li>
                             <li>Bonus insight, where appropriate</li>
+                            <li>Written summary (PDF) included</li>
                             <li>Delivered within 3 business days of your questions being submitted</li>
                         </ul>
                     </div>
+                    <p class="rd-ideal"><strong>Ideal if:</strong> you prefer to sit with the reading privately, rewatch sections, or your schedule or time zone makes a live appointment hard.</p>
+                    <a class="rd-btn" href="contact.html?type=recorded">Order a recorded reading</a>
                 </article>
 
-                <article class="reading-card">
-                    <h3>Face-to-Face Reading</h3>
-                    <p>A private in-person conversation with Loveleen.</p>
-                    <p>Meet at our studio in Box Hill – 2765 and work through your questions together.</p>
-                    <p>Available by enquiry. Contact us to arrange a suitable time.</p>
-
+                <article class="reading-card rd-card">
+                    <h3>The Personal Encounter</h3>
+                    <p class="rd-fmt">Face-to-Face Reading</p>
+                    <p class="rd-best">Best when you want the full presence of an in-person conversation.</p>
+                    <p>A private tarot reading with Loveleen at the studio in Box Hill – 2765, with space for conversation and reflection.</p>
                     <div class="price-list">
-                        <a href="contact.html">30 minutes — AUD $60</a>
-                        <a href="contact.html">60 minutes — AUD $80</a>
-                        <a href="contact.html">90 minutes — AUD $100</a>
+                        <a href="contact.html"><strong>The Essential — 30 minutes</strong><span>AUD $60</span></a>
+                        <a href="contact.html"><strong>The Insight — 60 minutes</strong><span>AUD $80</span></a>
+                        <a href="contact.html"><strong>The Deep Dive — 90 minutes</strong><span>AUD $100</span></a>
                     </div>
-
                     <div class="includes">
-                        <p>Every face-to-face reading includes:</p>
+                        <p>Every session includes:</p>
                         <ul>
                             <li>Personalised tarot interpretation</li>
                             <li>Private in-person session at our studio in Box Hill – 2765</li>
+                            <li>Time for follow-up questions</li>
                             <li>Written summary (PDF) included</li>
-                            <li>Time to ask follow-up questions in the session</li>
                         </ul>
                     </div>
+                    <p>Available by enquiry — limited studio slots.</p>
+                    <p class="rd-ideal"><strong>Ideal if:</strong> you value being in the same room and the energy of a shared space.</p>
+                    <a class="rd-btn" href="contact.html">Enquire about a face-to-face reading</a>
                 </article>
             </div>
+            <p class="rd-note">Most people start with a 60-minute live session or a 7-question recorded reading.</p>
         </section>
 
         <section>
             <img src="images/Collage2.jpg" alt="Honest Guidance delivered with care • Intuitive Insights for real-life situations • Clarity & Perspective to help you move forward • Empowering Reflection — you make the choices" class="values-image">
-            
-            <h2>Book a Reading</h2>
-            <p>Find the format that's right for you.</p>
-            
+
+            <div class="rd-value">
+                <h2>Your reading doesn't end when the session does</h2>
+                <p>Every reading comes with a personalised written summary, giving you something to return to, reflect on and revisit whenever you need it.</p>
+                <span class="rd-badge">Included with every reading</span>
+            </div>
+
+            <h2>Client words</h2>
+            <p class="rd-quote">&ldquo;I was hesitant at first, but I took a chance. I found answers I had been struggling to find — and I can say I found my clarity.&rdquo;</p>
+            <p class="rd-who">Anonymous · Live Reading</p>
+            <p class="rd-quote">&ldquo;This reading gave me clarity in my thoughts. Loveleen was amazing and very easy to deal with. The entire process was super smooth.&rdquo;</p>
+            <p class="rd-who">Nidhi · Recorded Reading</p>
+            <p class="rd-quote">&ldquo;Thank you, Loveleen, for such a beautiful and uplifting experience. Your warmth, kindness and positive energy made the reading truly special.&rdquo;</p>
+            <p class="rd-who">Ratinder · Face-to-Face Reading</p>
+
+            <h2>What happens next</h2>
+            <ol class="rd-steps">
+                <li>Choose your format and package.</li>
+                <li>Book online and receive your booking number, then pay securely via Stripe.</li>
+                <li>Live: you receive your Zoom or Google Meet details. Recorded: your video and written summary arrive within 3 business days. Face-to-face: arranged by enquiry at a time that suits you.</li>
+            </ol>
+
+            <h2>Your next step towards clarity starts here</h2>
+            <p>Every reading is an experience, not a prediction. Choose the format that feels right, and book or enquire when you're ready.</p>
+
             <div class="booking-options">
                 <div class="booking-card">
-                    <h3>Live Video Reading</h3>
-                    <p>Meet on Zoom or Google Meet and work through your questions together. 30, 60 or 90 minutes. Written summary (PDF) included.</p>
-                    <a href="contact.html?type=live">Book a Live Reading</a>
+                    <h3>The Clarity Sessions</h3>
+                    <p>Live Video Reading — meet on Zoom or Google Meet and work through your questions together. 30, 60 or 90 minutes. Written summary (PDF) included.</p>
+                    <a href="contact.html?type=live">Book a live conversation</a>
                 </div>
                 <div class="booking-card">
-                    <h3>Recorded Video Reading</h3>
-                    <p>Submit your questions and Loveleen records a personalised reading for you. 5, 7 or 11 questions. Written summary (PDF) included. Delivered within 3 business days of your questions being submitted.</p>
-                    <a href="contact.html?type=recorded">Order a Recorded Reading</a>
+                    <h3>The Clarity, On Your Time</h3>
+                    <p>Recorded Video Reading — submit your questions and Loveleen records a personalised reading for you. 5, 7 or 11 questions. Written summary (PDF) included. Delivered within 3 business days of your questions being submitted.</p>
+                    <a href="contact.html?type=recorded">Order a recorded reading</a>
                 </div>
                 <div class="booking-card">
-                    <h3>Face-to-Face Reading</h3>
-                    <p>Meet in person at our studio in Box Hill – 2765. 30, 60 or 90 minutes. Written summary (PDF) included. Available by enquiry — contact us to arrange.</p>
+                    <h3>The Personal Encounter</h3>
+                    <p>Face-to-Face Reading — meet in person at our studio in Box Hill – 2765. 30, 60 or 90 minutes. Written summary (PDF) included. Available by enquiry — contact us to arrange.</p>
                     <a href="contact.html">Enquire about a face-to-face reading</a>
                 </div>
             </div>
